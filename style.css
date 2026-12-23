@@ -1,0 +1,62 @@
+/* ST-QR-SingleRow: merge all #qr--bar button groups into one horizontally scrollable row */
+#qr--bar {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  justify-content: safe center !important;
+  gap: 5px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  padding: 2px 4px;
+  box-sizing: border-box;
+}
+
+#qr--bar::-webkit-scrollbar {
+  display: none;
+  height: 0;
+}
+
+#qr--bar > .qr--buttons {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  max-width: none !important;
+  gap: 5px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#qr--bar > .qr--buttons:empty {
+  display: none !important;
+}
+
+#qr--bar > .qr--buttons > .qr--buttons {
+  display: contents !important;
+}
+
+#qr--bar .qr--button {
+  flex: 0 0 auto !important;
+  white-space: nowrap !important;
+  margin: 2px 0 !important;
+}
+
+#qr--bar > #qr--popoutTrigger {
+  position: sticky !important;
+  right: 0 !important;
+  top: auto !important;
+  flex: 0 0 auto !important;
+  margin-left: 4px !important;
+  z-index: 2;
+}

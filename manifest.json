@@ -1,0 +1,12 @@
+{
+  "display_name": "QR Single Row Scroll (快捷栏单排横滑)",
+  "loading_order": 120,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Thidrek",
+  "version": "1.0.0",
+  "homePage": "https://github.com/Thidrek/ST-QR-SingleRow",
+  "auto_update": true
+}
